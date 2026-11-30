@@ -342,6 +342,7 @@ https://github.com/user-attachments/assets/011308cb-2ee0-4300-86f9-a54f8d5892a4
 <img width="1280" height="720" alt="Image" src="https://github.com/user-attachments/assets/7382484c-c098-402e-a769-e4b0059c9639" />
 
 
-#### **Contact**: Abhilasha
+#### **Contact**: 
+Abhilasha
 📧 Email: connectspace.abhilasha@gmail.com
 
