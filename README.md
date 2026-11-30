@@ -344,7 +344,6 @@ https://github.com/user-attachments/assets/011308cb-2ee0-4300-86f9-a54f8d5892a4
 
 #### **Contact**
 
-Abhilasha- Data Analyst
-
+Abhilasha
 📧 Email: connectspace.abhilasha@gmail.com
 
